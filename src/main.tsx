@@ -10,6 +10,7 @@ import { SingUp } from "./components/app/sign-in.tsx"
 import Posts from "./components/app/posts.tsx"
 import RenderPost from "./components/app/render-post.tsx"
 import Tiptap from "./components/app/create-posts.tsx"
+import Account from "./components/app/account.tsx"
 const root = document.getElementById("root")
 ReactDOM.createRoot(root!).render(
   <StrictMode>
@@ -22,7 +23,7 @@ ReactDOM.createRoot(root!).render(
             <Route path="/posts" element={<Posts />} />
             <Route path="/posts/:slug" element={<RenderPost />} />
             <Route path="/create-post" element={<Tiptap />} />
-            <Route path="/user" element={<div>user</div>} />
+            <Route path="/user" element={<Account />} />
           </Route>
         </Routes>
       </ThemeProvider>
